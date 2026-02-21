@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サイトタイトル</title>
+    <style>
+        /* リセット */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 1rem 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #ff9800;
+        }
+
+        .hero {
+            background: 
+            linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url("media/IMG_0733.jpg");
+            background-size: cover;
+            background-position: top;
+            background-repeat: no-repeat;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+        }
+
+        .section {
+            padding: 60px 0;
+            background: white;
+            margin-bottom: 10px;
+        }
+
+        .section h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: #fafafa;
+            padding: 20px;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .sample {
+            width: 200px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        @media(max-width: 768px){
+            nav {
+                flex-direction: column;
+            }
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <h1>ITcollege</h1>
+            <ul>
+                <li><a href="kadai.html">ホーム</a></li>
+                <li><a href="gohan.html">おすすめご飯紹介</a></li>
+                <li><a href="shumi.html">趣味紹介</a></li>
+                <li><a href="otoiawase.html">お問い合わせ</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="hero">
+    <div class="container">
+        <h1>武蔵家</h1>
+        <p>豚骨醤油の最強ラーメン</p>
+    </div>
+</div>
+
+<section class="section">
+    <div class="container">
+        <h2>お店の紹介</h2>
+        <p style="text-align:center;">
+            武蔵家は、家系ラーメンが食べられる超人気店です。
+            
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>おすすめメニュー</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>ラーメン</h3>
+                <p>定番の豚骨醤油ラーメン！</p>
+                <img src="media/IMG_05201.jpg" alt="ラーメン" class="sample">
+            </div>
+            <div class="card">
+                <h3>沖縄盛り</h3>
+                <p>トッピング全部乗せの最強！</p>
+                写真ないです
+            </div>
+            <div class="card">
+                <h3>背脂ライス</h3>
+                <p>背脂たっぷりのライス！</p>
+                <p>スープと一緒に食べたら最高！</p>
+                <img src="media/IMG_0520 - コピー.jpg" alt="背脂ライス" class="sample">
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>店舗情報</h2>
+        <p style="text-align:center;">
+            店名：Ramen武蔵家 那覇牧志<br>
+            場所：沖縄県那覇市牧志<br>
+            営業時間：11:00〜21:00<br>
+            定休日：なし（変更の場合あり）
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 佐久田の補習課題</p>
+</footer>
+
+</body>
+</html>
